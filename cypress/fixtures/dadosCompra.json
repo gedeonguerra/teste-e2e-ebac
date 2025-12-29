@@ -1,0 +1,14 @@
+{
+  "usuario": "testeneto@teste.com",
+  "senha": "123",
+  "nome": "João",
+  "sobrenome": "Silva",
+  "empresa": "EBAC",
+  "pais": "Brasil",
+  "endereco": "Rua Teste",
+  "numero": "123",
+  "cidade": "São Paulo",
+  "estado": "São Paulo",
+  "cep": "01310-100",
+  "telefone": "11999999999"
+}
