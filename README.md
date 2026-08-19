@@ -1,51 +1,32 @@
-# Testes End to End - Ebac Shop
-### Exercício para os alunos de Qualidade de software da EBAC 
+# EBAC Shop — Testes E2E com Cypress
+> Projeto de estudo/exercício de curso — mantido como registro de aprendizado.
 
-Ebac shop: http://lojaebac.ebaconline.art.br/
+Testes E2E automatizados com Cypress sobre a [EBAC Shop](http://lojaebac.ebaconline.art.br/), uma loja WooCommerce fake usada para prática de automação, cobrindo login e o fluxo completo de compra (seleção de produto, variações, carrinho e checkout).
 
-## Clonando e executando em sua máquina
+## Stack
+- [Cypress](https://www.cypress.io/)
+- EBAC Shop (WooCommerce, app fake para testes)
 
-### Pré-requisito:
-
--Node.js - Você encontra em: https://nodejs.org/en/
-
--Visual Studio Code ou qualquer editor de texto - você encontra em: https://code.visualstudio.com/download
-
--Git: você encontra em: https://git-scm.com/downloads
-
-
-Via terminal, rode os seguintes comandos:
-```  
-git clone https://github.com/EBAC-QE/teste-e2e-ebac.git
+## Estrutura
 ```
-```
-cd teste-e2e-ebac
-```
-
-#### Para instalar as dependencias:
-```
-npm install 
+cypress/
+├── e2e/
+│   ├── login.cy.js
+│   └── exercicio-e2e.cy.js
+├── fixtures/
+│   ├── perfil.json
+│   └── dadosCompra.json
+└── support/
+    ├── commands.js         # cy.login() customizado
+    └── page_objects/
 ```
 
-#### Para executar em moodo Headlesss via console:
+## Cenários cobertos
+- Login com comando customizado e com fixture
+- Fluxo de compra completo: seleção de produto e variações (tamanho/cor), carrinho, preenchimento de endereço de faturamento, aceite de termos e confirmação de pedido
+
+## Como rodar
+```bash
+npm install
+npx cypress open    # ou: npx cypress run
 ```
-npx cypress run
-```
-
-#### Para executar via Dashboard:
-```
-npx cypress open 
-```
-Após abrir o dashboard, selecione um dos navegadores (De preferencia Electron) e siga com as execuções. 
-
-
-### Bibliotecas de apoio:
--Cypress: Framework de automação: https://cypress.io/
-
-### Bom exercício ;) 
-Fábio & José Ernesto
-Qualidade de software
-
-
-
-
